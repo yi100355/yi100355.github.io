@@ -103,6 +103,50 @@
       z-index: 1;
     }
 
+    .custom-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0.34;
+      pointer-events: none;
+    }
+
+    .rehearsal-ribbon {
+      position: fixed;
+      top: 68px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 15;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(255, 168, 38, 0.20);
+      border: 1px solid rgba(255, 196, 86, 0.65);
+      color: #ffe7a8;
+      font-size: 0.8rem;
+      font-weight: 700;
+      backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .rehearsal-ribbon[hidden] { display: none; }
+
+    .rehearsal-ribbon button {
+      appearance: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 3px 10px;
+      background: #f6c462;
+      color: #220b05;
+      font: inherit;
+      font-size: 0.74rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
     .hud {
       position: fixed;
       inset: 0;
@@ -803,7 +847,12 @@
   </style>
 </head>
 <body>
+  <div class="custom-bg" id="customBgLayer" aria-hidden="true"></div>
   <canvas id="stageCanvas" aria-label="3D 粒子星云抽奖舞台"></canvas>
+  <div class="rehearsal-ribbon" id="rehearsalRibbon" hidden>
+    <span>🎭 彩排演练模式（不计入正式场）</span>
+    <button type="button" id="exitRehearsalBtn">切回正式场并清空彩排记录</button>
+  </div>
 
   <div class="hud">
     <header class="topbar">
@@ -817,6 +866,7 @@
           <button type="button" class="theme-pill" data-theme-btn="nebula" aria-pressed="false">星海</button>
           <button type="button" class="theme-pill" data-theme-btn="aurora" aria-pressed="false">极光</button>
         </div>
+        <button type="button" class="btn" id="rehearsalBtn" title="开启彩排演练模式，演练完一键清空切回正式场">🎭 彩排</button>
         <button type="button" class="btn" id="soundBtn" title="开关合成音效 (M)">🔊 音效</button>
         <button type="button" class="btn" id="fullscreenBtn" title="全屏大屏模式 (F)">⛶ 全屏</button>
         <button type="button" class="btn" id="settingsBtn">⚙ 名单与奖项</button>
@@ -861,6 +911,7 @@
         <div class="receipt-box" id="fairnessReceipt"></div>
       </div>
       <div class="dlg-foot">
+        <button type="button" class="btn" id="copyRoundBtn">📋 复制群喜报</button>
         <button type="button" class="btn btn-danger" id="revokeRoundBtn">↩ 有人弃权，撤销本轮重抽</button>
         <button type="button" class="btn btn-accent" data-close-dialog="winnerDialog">继续抽奖（Space）</button>
       </div>
@@ -926,6 +977,14 @@
             <input type="checkbox" id="allowRepeatCheck">
             <span>允许已中奖人员重复中奖（默认关闭，每人限中一次）</span>
           </label>
+          <div class="inline-tools" style="margin-top:12px;">
+            <label class="btn" style="cursor:pointer;">
+              🖼 上传大屏自定义背景图（自动烘焙进离线单文件）
+              <input type="file" id="bgFileInput" accept="image/*" hidden>
+            </label>
+            <button type="button" class="btn" id="clearBgBtn">清除背景图</button>
+            <span id="bgStatusText" style="font-size:0.78rem;color:var(--text-muted);">未设置</span>
+          </div>
           <p style="margin:12px 0 0;font-size:0.82rem;color:var(--text-muted);line-height:1.6;">
             提示：点右上角 <strong>「📦 导出离线单文件」</strong> 后，系统会把当前标题、全部员工名单、奖项配置和 3D 抽奖引擎打包成一个不到 60 KB 的纯离线 HTML 文件，带去酒店断网电脑直接双击打开即可使用，零弹窗、零广告、零网络依赖。
           </p>
@@ -947,6 +1006,7 @@
       </div>
       <div class="dlg-body" id="historyBody"></div>
       <div class="dlg-foot">
+        <button type="button" class="btn" id="copyAllNoticeBtn">📋 复制全部中奖群喜报</button>
         <button type="button" class="btn btn-danger" id="clearHistoryBtn">🗑 清空中奖记录</button>
         <button type="button" class="btn btn-accent" id="exportCsvBtn">📥 导出中奖 CSV（Excel 兼容）</button>
       </div>
@@ -976,7 +1036,7 @@
           <div class="qr-frame">
             <img src="./assets/alipay-qr.jpg" alt="支付宝自愿投喂二维码（阳光餐厅）" loading="lazy" width="240" height="360">
           </div>
-          <p class="support-note">纯自愿开源赞赏 · 不付钱也能 100% 完整使用与导出离线版 · <a href="https://github.com/yi100355/yi100355.github.io" target="_blank" rel="noopener" style="color:var(--accent);">查看 GitHub 开源源码与透明战报 →</a></p>
+          <p class="support-note">纯自愿开源赞赏 · 不付钱也能 100% 完整使用与导出离线版 · <a href="https://github.com/yi100355/NebulaDraw" target="_blank" rel="noopener" style="color:var(--accent);">查看 GitHub 开源源码与透明战报 →</a></p>
         </div>
       </div>
     </div>
@@ -1226,6 +1286,8 @@
           theme: 'gold',
           sound: true,
           allowRepeat: false,
+          rehearsal: false,
+          bgImage: '',
           prizes: [],
           roster: [],
           history: [],
@@ -1252,6 +1314,8 @@
             theme: state.theme,
             sound: state.sound,
             allowRepeat: state.allowRepeat,
+            rehearsal: state.rehearsal,
+            bgImage: state.bgImage,
             prizes: state.prizes,
             roster: state.roster,
             history: state.history,
@@ -1263,6 +1327,15 @@
       // ---- DOM Refs ----
       const el = {
         canvas: document.getElementById('stageCanvas'),
+        customBgLayer: document.getElementById('customBgLayer'),
+        rehearsalRibbon: document.getElementById('rehearsalRibbon'),
+        rehearsalBtn: document.getElementById('rehearsalBtn'),
+        exitRehearsalBtn: document.getElementById('exitRehearsalBtn'),
+        copyRoundBtn: document.getElementById('copyRoundBtn'),
+        copyAllNoticeBtn: document.getElementById('copyAllNoticeBtn'),
+        bgFileInput: document.getElementById('bgFileInput'),
+        clearBgBtn: document.getElementById('clearBgBtn'),
+        bgStatusText: document.getElementById('bgStatusText'),
         eventTitle: document.getElementById('eventTitle'),
         eventSubtitle: document.getElementById('eventSubtitle'),
         prizeStrip: document.getElementById('prizeStrip'),
@@ -1583,6 +1656,9 @@
         el.eventSubtitle.textContent = state.subtitle;
         document.title = `${state.title} — NebulaDraw 2027`;
         el.soundBtn.textContent = state.sound ? '🔊 音效' : '🔇 静音';
+        el.rehearsalRibbon.hidden = !state.rehearsal;
+        el.rehearsalBtn.textContent = state.rehearsal ? '🎭 彩排中' : '🎭 彩排';
+        el.customBgLayer.style.backgroundImage = state.bgImage ? `url(${state.bgImage})` : '';
 
         // Prize strip
         el.prizeStrip.innerHTML = '';
@@ -1754,6 +1830,7 @@
         el.titleInput.value = state.title;
         el.subtitleInput.value = state.subtitle;
         el.allowRepeatCheck.checked = state.allowRepeat;
+        el.bgStatusText.textContent = state.bgImage ? `已载入（约 ${Math.round(state.bgImage.length / 1024)} KB）` : '未设置';
         el.settingsDialog.showModal();
       }
 
@@ -1806,6 +1883,8 @@
           theme: state.theme,
           sound: state.sound,
           allowRepeat: state.allowRepeat,
+          rehearsal: false,
+          bgImage: state.bgImage || '',
           prizes: state.prizes,
           roster: state.roster
         };
@@ -1941,6 +2020,93 @@
         renderUI();
         closeTopLayer(el.historyDialog);
         showToast('中奖记录已清空');
+      });
+
+      function formatGroupNotice(records) {
+        if (!records.length) return '';
+        const lines = [`🎉【${state.title} · 中奖喜报】`];
+        records.slice().reverse().forEach((h) => {
+          const names = h.winners.map((w) => w.dept ? `${w.name}（${w.dept}）` : w.name).join('、');
+          lines.push(`🏆 ${h.prizeName}${h.gift ? `（${h.gift}）` : ''}：${names}`);
+        });
+        lines.push(`🔒 校验回执：SHA-256 ${records[0].hash.slice(0, 12)}`);
+        return lines.join('\n');
+      }
+
+      async function copyText(text, okMsg) {
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast(okMsg);
+        } catch (_) {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+          showToast(okMsg);
+        }
+      }
+
+      el.rehearsalBtn.addEventListener('click', () => {
+        if (isSpinning) return;
+        state.rehearsal = !state.rehearsal;
+        persistState();
+        renderUI();
+        showToast(state.rehearsal ? '已进入彩排演练模式，彩排结束可一键清空切正式场' : '已切换回正式开奖模式');
+      });
+
+      el.exitRehearsalBtn.addEventListener('click', () => {
+        if (isSpinning) return;
+        state.rehearsal = false;
+        state.history = [];
+        persistState();
+        rebuildSphereNodes();
+        renderUI();
+        showToast('彩排记录已清零，现已进入正式开奖模式！');
+      });
+
+      el.copyRoundBtn.addEventListener('click', () => {
+        if (!state.history.length) return;
+        copyText(formatGroupNotice([state.history[0]]), '已复制本轮中奖喜报，可直接粘贴到微信/钉钉群');
+      });
+
+      el.copyAllNoticeBtn.addEventListener('click', () => {
+        if (!state.history.length) { showToast('暂无中奖记录'); return; }
+        copyText(formatGroupNotice(state.history), '已复制全部中奖喜报，可直接粘贴到公司大群');
+      });
+
+      el.bgFileInput.addEventListener('change', (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          const img = new Image();
+          img.onload = () => {
+            const maxW = 1280;
+            const scale = Math.min(1, maxW / img.width);
+            const c = document.createElement('canvas');
+            c.width = Math.max(1, Math.round(img.width * scale));
+            c.height = Math.max(1, Math.round(img.height * scale));
+            c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+            state.bgImage = c.toDataURL('image/jpeg', 0.72);
+            persistState();
+            renderUI();
+            el.bgStatusText.textContent = `已载入（约 ${Math.round(state.bgImage.length / 1024)} KB）`;
+            showToast('背景图已应用，导出离线单文件时会自动打包内置');
+          };
+          img.src = reader.result;
+        };
+        reader.readAsDataURL(file);
+        e.target.value = '';
+      });
+
+      el.clearBgBtn.addEventListener('click', () => {
+        state.bgImage = '';
+        persistState();
+        renderUI();
+        el.bgStatusText.textContent = '未设置';
+        showToast('已清除自定义背景图');
       });
 
       el.exportCsvBtn.addEventListener('click', exportWinnersCsv);
