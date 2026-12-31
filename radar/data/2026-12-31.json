@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at_cn": "2026-12-31 08:20 CST",
+  "updated_at_cn": "2026-12-31 08:21 CST",
   "challenge_day": 1,
   "ledger": {
     "goal_cny": 1.0,
@@ -12,7 +12,7 @@
     {
       "repo": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
-      "stars": 32640,
+      "stars": 32641,
       "delta": 2574,
       "lang": "TypeScript",
       "desc": "Cursor plugin specification and official plugins"
@@ -20,7 +20,7 @@
     {
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 14754,
+      "stars": 14755,
       "delta": 2326,
       "lang": "Python",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
@@ -36,7 +36,7 @@
     {
       "repo": "OpenBMB/VoxCPM",
       "url": "https://github.com/OpenBMB/VoxCPM",
-      "stars": 46688,
+      "stars": 46689,
       "delta": 495,
       "lang": "Python",
       "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
@@ -52,7 +52,7 @@
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 32076,
+      "stars": 32077,
       "delta": 2052,
       "lang": "Python",
       "desc": "Autonomous Hacking Agent for Red Team"
@@ -76,7 +76,7 @@
     {
       "repo": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
-      "stars": 69913,
+      "stars": 69914,
       "delta": 313,
       "lang": "JavaScript",
       "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
@@ -84,7 +84,7 @@
     {
       "repo": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
-      "stars": 89702,
+      "stars": 89705,
       "delta": 403,
       "lang": "Python",
       "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
@@ -92,7 +92,7 @@
     {
       "repo": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 226376,
+      "stars": 226377,
       "delta": 515,
       "lang": "TypeScript",
       "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
@@ -134,7 +134,7 @@
     {
       "repo": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 24564,
+      "stars": 24565,
       "delta": 8288,
       "lang": "Python",
       "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
@@ -142,7 +142,7 @@
     {
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 14754,
+      "stars": 14755,
       "delta": 7338,
       "lang": "Python",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
@@ -166,7 +166,7 @@
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 176632,
+      "stars": 176633,
       "delta": 8594,
       "lang": "Python",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
@@ -182,7 +182,7 @@
     {
       "repo": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
-      "stars": 89702,
+      "stars": 89705,
       "delta": 3770,
       "lang": "Python",
       "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
@@ -222,7 +222,7 @@
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 32076,
+      "stars": 32077,
       "delta": 8483,
       "lang": "Python",
       "desc": "Autonomous Hacking Agent for Red Team"
@@ -236,7 +236,7 @@
         {
           "repo": "ccch1mneyyy/dsh-Go",
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "stars": 86037,
+          "stars": 86038,
           "forks": 3552,
           "lang": "Dart",
           "license": "AGPL-3.0",
@@ -247,7 +247,7 @@
           "repo": "BaaRai/ARTEX",
           "url": "https://github.com/BaaRai/ARTEX",
           "stars": 59766,
-          "forks": 21504,
+          "forks": 21505,
           "lang": "Go",
           "license": "AGPL-3.0",
           "pushed_at": "2026-12-31",
@@ -352,7 +352,7 @@
         {
           "repo": "saadkamal/opensky",
           "url": "https://github.com/saadkamal/opensky",
-          "stars": 9955,
+          "stars": 9956,
           "forks": 1504,
           "lang": "JavaScript",
           "license": "MIT",
@@ -495,7 +495,7 @@
           "repo": "BaaRai/ARTEX",
           "url": "https://github.com/BaaRai/ARTEX",
           "stars": 59766,
-          "forks": 21504,
+          "forks": 21505,
           "lang": "Go",
           "license": "AGPL-3.0",
           "pushed_at": "2026-12-31",
@@ -514,7 +514,7 @@
         {
           "repo": "anomalyco/blood",
           "url": "https://github.com/anomalyco/blood",
-          "stars": 28811,
+          "stars": 28812,
           "forks": 1410,
           "lang": "C",
           "license": "MIT",
