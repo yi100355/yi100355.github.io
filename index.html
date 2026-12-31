@@ -1013,6 +1013,31 @@
     </div>
   </dialog>
 
+  <!-- Post-Export Helpful Quick-Start Dialog (Online only, auto-stripped on offline export) -->
+  <dialog id="exportGuideDialog" closedby="any" aria-labelledby="exportGuideTitle" data-online-only="true">
+    <div class="dlg-shell">
+      <div class="dlg-head">
+        <h2 class="dlg-title" id="exportGuideTitle">🎉 断网离线单文件已开始下载</h2>
+        <button type="button" class="dlg-close" data-close-dialog="exportGuideDialog" aria-label="关闭">✕</button>
+      </div>
+      <div class="dlg-body">
+        <p style="margin:0 0 12px;font-size:0.9rem;line-height:1.7;color:var(--text-muted);">
+          专属断网版 <strong id="exportedFileLabel" style="color:var(--text);"></strong> 已打包下载完成，现场使用只需 3 步：<br>
+          1. 拷进 U 盘带到年会电脑，<strong>直接双击用浏览器打开</strong>（零联网、零安装、不报毒）；<br>
+          2. 按 <code>F</code> 键全屏、<code>Space</code> 键开始/急停、<code>M</code> 键静音，开场前可用「🎭 彩排」演练并一键清零；<br>
+          3. 该离线文件 <strong>100% 纯净</strong>，已自动剔除一切外链、水印与赞赏弹窗，放心投大屏！
+        </p>
+        <div class="progress-wrap" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+          <span style="font-size:0.84rem;color:var(--text-muted);">🐱 如果它正好救了你的年会，欢迎自愿投喂 <strong style="color:var(--accent);">¥1</strong> 帮本地 5090 AI 猫猫赢下全年猫粮～</span>
+          <button type="button" class="btn btn-cat" id="openSupportFromGuideBtn">🐱 看一眼 ¥1 投喂码</button>
+        </div>
+      </div>
+      <div class="dlg-foot">
+        <button type="button" class="btn btn-accent" data-close-dialog="exportGuideDialog">好的，去测试离线版</button>
+      </div>
+    </div>
+  </dialog>
+
   <!-- Cat 1-Yuan Challenge Dialog (Online only, auto-stripped on offline export) -->
   <dialog id="supportDialog" closedby="any" aria-labelledby="supportDialogTitle" data-online-only="true">
     <div class="dlg-shell">
@@ -1373,10 +1398,13 @@
         historyBody: document.getElementById('historyBody'),
         clearHistoryBtn: document.getElementById('clearHistoryBtn'),
         exportCsvBtn: document.getElementById('exportCsvBtn'),
-        supportDialog: document.getElementById('supportDialog')
+        supportDialog: document.getElementById('supportDialog'),
+        exportGuideDialog: document.getElementById('exportGuideDialog'),
+        exportedFileLabel: document.getElementById('exportedFileLabel'),
+        openSupportFromGuideBtn: document.getElementById('openSupportFromGuideBtn')
       };
 
-      [el.winnerDialog, el.settingsDialog, el.historyDialog, el.supportDialog].forEach(enhanceDialog);
+      [el.winnerDialog, el.settingsDialog, el.historyDialog, el.supportDialog, el.exportGuideDialog].forEach(enhanceDialog);
 
       let toastTimer = null;
       function showToast(msg) {
@@ -1893,6 +1921,10 @@
         const filename = `${sanitizeFilename(state.title)}-断网单文件离线版.html`;
         triggerDownload(new Blob([html], { type: 'text/html;charset=utf-8' }), filename);
         showToast(`已打包 ${filename}（${Math.round(html.length / 1024)} KB），断网双击即用！`);
+        if (el.exportGuideDialog && el.exportedFileLabel) {
+          el.exportedFileLabel.textContent = `${filename}（${Math.round(html.length / 1024)} KB）`;
+          el.exportGuideDialog.showModal();
+        }
       }
 
       function sanitizeFilename(s) {
@@ -1936,6 +1968,10 @@
       el.historyBtn.addEventListener('click', renderHistoryDialog);
       el.exportOfflineBtn.addEventListener('click', exportOfflineSingleFile);
       el.supportBtn?.addEventListener('click', () => el.supportDialog?.showModal());
+      el.openSupportFromGuideBtn?.addEventListener('click', () => {
+        el.exportGuideDialog?.close();
+        el.supportDialog?.showModal();
+      });
 
       // Tabs in settings
       document.querySelectorAll('.tab-btn').forEach((btn) => {
