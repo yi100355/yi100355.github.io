@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at_cn": "2026-12-31 08:19 CST",
+  "updated_at_cn": "2026-12-31 08:20 CST",
   "challenge_day": 1,
   "ledger": {
     "goal_cny": 1.0,
@@ -12,7 +12,7 @@
     {
       "repo": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
-      "stars": 32637,
+      "stars": 32640,
       "delta": 2574,
       "lang": "TypeScript",
       "desc": "Cursor plugin specification and official plugins"
@@ -20,7 +20,7 @@
     {
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 14752,
+      "stars": 14754,
       "delta": 2326,
       "lang": "Python",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
@@ -28,7 +28,7 @@
     {
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars": 362367,
+      "stars": 362366,
       "delta": 1689,
       "lang": "Shell",
       "desc": "Skills for Real Engineers. Straight from my .agents directory."
@@ -36,7 +36,7 @@
     {
       "repo": "OpenBMB/VoxCPM",
       "url": "https://github.com/OpenBMB/VoxCPM",
-      "stars": 46687,
+      "stars": 46688,
       "delta": 495,
       "lang": "Python",
       "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
@@ -44,7 +44,7 @@
     {
       "repo": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
-      "stars": 133991,
+      "stars": 133992,
       "delta": 1065,
       "lang": "Rust",
       "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
@@ -60,7 +60,7 @@
     {
       "repo": "infiniflow/ragflow",
       "url": "https://github.com/infiniflow/ragflow",
-      "stars": 97201,
+      "stars": 97203,
       "delta": 635,
       "lang": "Go",
       "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
@@ -84,7 +84,7 @@
     {
       "repo": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
-      "stars": 89701,
+      "stars": 89702,
       "delta": 403,
       "lang": "Python",
       "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
@@ -100,7 +100,7 @@
     {
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 346115,
+      "stars": 346116,
       "delta": 541,
       "lang": "Shell",
       "desc": "An agentic skills framework & software development methodology that works."
@@ -108,7 +108,7 @@
     {
       "repo": "physicsdolphin/nv-uefi-unlocker",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "stars": 5843,
+      "stars": 5845,
       "delta": 1170,
       "lang": "Rust",
       "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-p"
@@ -142,7 +142,7 @@
     {
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 14753,
+      "stars": 14754,
       "delta": 7338,
       "lang": "Python",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
@@ -166,7 +166,7 @@
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 176629,
+      "stars": 176632,
       "delta": 8594,
       "lang": "Python",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
@@ -247,7 +247,7 @@
           "repo": "BaaRai/ARTEX",
           "url": "https://github.com/BaaRai/ARTEX",
           "stars": 59766,
-          "forks": 21503,
+          "forks": 21504,
           "lang": "Go",
           "license": "AGPL-3.0",
           "pushed_at": "2026-12-31",
@@ -495,7 +495,7 @@
           "repo": "BaaRai/ARTEX",
           "url": "https://github.com/BaaRai/ARTEX",
           "stars": 59766,
-          "forks": 21503,
+          "forks": 21504,
           "lang": "Go",
           "license": "AGPL-3.0",
           "pushed_at": "2026-12-31",
@@ -514,7 +514,7 @@
         {
           "repo": "anomalyco/blood",
           "url": "https://github.com/anomalyco/blood",
-          "stars": 28809,
+          "stars": 28811,
           "forks": 1410,
           "lang": "C",
           "license": "MIT",
