@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated_at_cn": "2026-12-31 10:22 CST",
+  "updated_at_cn": "2026-12-31 15:03 CST",
   "challenge_day": 1,
   "ledger": {
     "goal_cny": 1.0,
@@ -12,7 +12,7 @@
     {
       "repo": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
-      "stars": 32840,
+      "stars": 33273,
       "delta": 2574,
       "lang": "TypeScript",
       "desc": "Cursor plugin specification and official plugins"
@@ -20,7 +20,7 @@
     {
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 14876,
+      "stars": 15159,
       "delta": 2326,
       "lang": "Python",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
@@ -28,7 +28,7 @@
     {
       "repo": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "stars": 362504,
+      "stars": 362775,
       "delta": 1689,
       "lang": "Shell",
       "desc": "Skills for Real Engineers. Straight from my .agents directory."
@@ -36,7 +36,7 @@
     {
       "repo": "OpenBMB/VoxCPM",
       "url": "https://github.com/OpenBMB/VoxCPM",
-      "stars": 46775,
+      "stars": 46931,
       "delta": 495,
       "lang": "Python",
       "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning"
@@ -44,7 +44,7 @@
     {
       "repo": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
-      "stars": 134079,
+      "stars": 134269,
       "delta": 1065,
       "lang": "Rust",
       "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
@@ -52,7 +52,7 @@
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 32197,
+      "stars": 32467,
       "delta": 2052,
       "lang": "Python",
       "desc": "Autonomous Hacking Agent for Red Team"
@@ -60,7 +60,7 @@
     {
       "repo": "infiniflow/ragflow",
       "url": "https://github.com/infiniflow/ragflow",
-      "stars": 97248,
+      "stars": 97362,
       "delta": 635,
       "lang": "Go",
       "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
@@ -68,7 +68,7 @@
     {
       "repo": "thisnick/agent-wechat",
       "url": "https://github.com/thisnick/agent-wechat",
-      "stars": 5781,
+      "stars": 5814,
       "delta": 1024,
       "lang": "HTML",
       "desc": "Paused. Updates: thisnick.me/updates"
@@ -76,7 +76,7 @@
     {
       "repo": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
-      "stars": 69989,
+      "stars": 70141,
       "delta": 313,
       "lang": "JavaScript",
       "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering."
@@ -84,7 +84,7 @@
     {
       "repo": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
-      "stars": 89808,
+      "stars": 90017,
       "delta": 403,
       "lang": "Python",
       "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
@@ -92,7 +92,7 @@
     {
       "repo": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 226475,
+      "stars": 226685,
       "delta": 515,
       "lang": "TypeScript",
       "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
@@ -100,7 +100,7 @@
     {
       "repo": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "stars": 346178,
+      "stars": 346294,
       "delta": 541,
       "lang": "Shell",
       "desc": "An agentic skills framework & software development methodology that works."
@@ -108,7 +108,7 @@
     {
       "repo": "physicsdolphin/nv-uefi-unlocker",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-      "stars": 6018,
+      "stars": 6429,
       "delta": 1170,
       "lang": "Rust",
       "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-p"
@@ -116,7 +116,7 @@
     {
       "repo": "yushui2022/Moltskin-Browser",
       "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "stars": 2845,
+      "stars": 2958,
       "delta": 520,
       "lang": "Python",
       "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)."
@@ -124,7 +124,7 @@
     {
       "repo": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 278270,
+      "stars": 278392,
       "delta": 776,
       "lang": "Python",
       "desc": "The agent that grows with you"
@@ -134,7 +134,7 @@
     {
       "repo": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 24601,
+      "stars": 24705,
       "delta": 8288,
       "lang": "Python",
       "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
@@ -142,7 +142,7 @@
     {
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 14876,
+      "stars": 15159,
       "delta": 7338,
       "lang": "Python",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
@@ -150,7 +150,7 @@
     {
       "repo": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars": 16138,
+      "stars": 16274,
       "delta": 7506,
       "lang": "Python",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
@@ -158,7 +158,7 @@
     {
       "repo": "NVIDIA/NOCA",
       "url": "https://github.com/NVIDIA/NOCA",
-      "stars": 14995,
+      "stars": 15064,
       "delta": 4788,
       "lang": "Python",
       "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
@@ -166,7 +166,7 @@
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 176703,
+      "stars": 176864,
       "delta": 8594,
       "lang": "Python",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
@@ -174,7 +174,7 @@
     {
       "repo": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "stars": 131293,
+      "stars": 131432,
       "delta": 8092,
       "lang": "Python",
       "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
@@ -182,7 +182,7 @@
     {
       "repo": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
-      "stars": 89808,
+      "stars": 90017,
       "delta": 3770,
       "lang": "Python",
       "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
@@ -190,7 +190,7 @@
     {
       "repo": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
-      "stars": 9628,
+      "stars": 9658,
       "delta": 2790,
       "lang": "Python",
       "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content en"
@@ -198,7 +198,7 @@
     {
       "repo": "hacksider/Deep-Live-Cam",
       "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "stars": 103585,
+      "stars": 103621,
       "delta": 2399,
       "lang": "Python",
       "desc": "real time face swap and one-click video deepfake with only a single image"
@@ -206,7 +206,7 @@
     {
       "repo": "anhao/ai-pose-gallery-zh",
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "stars": 13408,
+      "stars": 13485,
       "delta": 2377,
       "lang": "TypeScript",
       "desc": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &"
@@ -214,7 +214,7 @@
     {
       "repo": "Gamer92000/echo-dot-assist",
       "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "stars": 4712,
+      "stars": 4730,
       "delta": 1662,
       "lang": "C",
       "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiro"
@@ -222,7 +222,7 @@
     {
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 32197,
+      "stars": 32467,
       "delta": 8483,
       "lang": "Python",
       "desc": "Autonomous Hacking Agent for Red Team"
@@ -236,8 +236,8 @@
         {
           "repo": "ccch1mneyyy/dsh-Go",
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "stars": 86150,
-          "forks": 3558,
+          "stars": 86440,
+          "forks": 3570,
           "lang": "Dart",
           "license": "AGPL-3.0",
           "pushed_at": "2026-12-30",
@@ -246,8 +246,8 @@
         {
           "repo": "BaaRai/ARTEX",
           "url": "https://github.com/BaaRai/ARTEX",
-          "stars": 59887,
-          "forks": 21545,
+          "stars": 60171,
+          "forks": 21668,
           "lang": "Go",
           "license": "AGPL-3.0",
           "pushed_at": "2026-12-31",
@@ -256,8 +256,8 @@
         {
           "repo": "walidboulanouar/freefall",
           "url": "https://github.com/walidboulanouar/freefall",
-          "stars": 47798,
-          "forks": 7806,
+          "stars": 47910,
+          "forks": 7819,
           "lang": "Python",
           "license": "MIT",
           "pushed_at": "2026-12-30",
@@ -266,8 +266,8 @@
         {
           "repo": "wrong-nebula/sculta",
           "url": "https://github.com/wrong-nebula/sculta",
-          "stars": 42578,
-          "forks": 3271,
+          "stars": 42748,
+          "forks": 3280,
           "lang": "Rust",
           "license": "MIT",
           "pushed_at": "2026-12-29",
@@ -276,8 +276,8 @@
         {
           "repo": "tangency-labs/solidcraft",
           "url": "https://github.com/tangency-labs/solidcraft",
-          "stars": 23749,
-          "forks": 3529,
+          "stars": 23772,
+          "forks": 3530,
           "lang": "Rust",
           "license": "Apache-2.0",
           "pushed_at": "2026-12-31",
@@ -286,18 +286,18 @@
         {
           "repo": "erkamyaman/rust-anything",
           "url": "https://github.com/erkamyaman/rust-anything",
-          "stars": 18906,
-          "forks": 1596,
+          "stars": 18927,
+          "forks": 1597,
           "lang": "Rust",
           "license": "MIT",
-          "pushed_at": "2026-12-30",
+          "pushed_at": "2026-12-31",
           "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko"
         },
         {
           "repo": "l0ng-ai/openidea",
           "url": "https://github.com/l0ng-ai/openidea",
-          "stars": 18158,
-          "forks": 1826,
+          "stars": 18238,
+          "forks": 1837,
           "lang": "TypeScript",
           "license": "Apache-2.0",
           "pushed_at": "2026-12-31",
@@ -306,8 +306,8 @@
         {
           "repo": "microsoft/FreeHand",
           "url": "https://github.com/microsoft/FreeHand",
-          "stars": 15432,
-          "forks": 1330,
+          "stars": 15465,
+          "forks": 1334,
           "lang": "Python",
           "license": "MIT",
           "pushed_at": "2026-12-31",
@@ -322,8 +322,8 @@
         {
           "repo": "JuneYaooo/rea-video",
           "url": "https://github.com/JuneYaooo/rea-video",
-          "stars": 23111,
-          "forks": 3199,
+          "stars": 23152,
+          "forks": 3201,
           "lang": "Python",
           "license": "Apache-2.0",
           "pushed_at": "2026-12-30",
@@ -332,18 +332,18 @@
         {
           "repo": "PopostAI/popost",
           "url": "https://github.com/PopostAI/popost",
-          "stars": 13699,
-          "forks": 905,
+          "stars": 13797,
+          "forks": 914,
           "lang": "TypeScript",
           "license": "NOASSERTION",
-          "pushed_at": "2026-12-30",
+          "pushed_at": "2026-12-31",
           "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Co"
         },
         {
           "repo": "anhao/ai-pose-gallery-zh",
           "url": "https://github.com/anhao/ai-pose-gallery-zh",
-          "stars": 13408,
-          "forks": 3394,
+          "stars": 13485,
+          "forks": 3415,
           "lang": "TypeScript",
           "license": "MIT",
           "pushed_at": "2026-12-29",
@@ -352,8 +352,8 @@
         {
           "repo": "saadkamal/opensky",
           "url": "https://github.com/saadkamal/opensky",
-          "stars": 9970,
-          "forks": 1506,
+          "stars": 10015,
+          "forks": 1512,
           "lang": "JavaScript",
           "license": "MIT",
           "pushed_at": "2026-12-31",
@@ -362,8 +362,8 @@
         {
           "repo": "51bodila/all-uncensored-ai",
           "url": "https://github.com/51bodila/all-uncensored-ai",
-          "stars": 9896,
-          "forks": 1095,
+          "stars": 9926,
+          "forks": 1099,
           "lang": "Python",
           "license": "MIT",
           "pushed_at": "2026-12-28",
@@ -372,32 +372,32 @@
         {
           "repo": "doorlessai/explainer-video",
           "url": "https://github.com/doorlessai/explainer-video",
-          "stars": 8041,
-          "forks": 1291,
+          "stars": 8085,
+          "forks": 1300,
           "lang": "HTML",
           "license": "MIT",
-          "pushed_at": "2026-12-29",
+          "pushed_at": "2026-12-31",
           "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor."
         },
         {
           "repo": "lymvista/DeskDive",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 7320,
-          "forks": 824,
+          "stars": 7367,
+          "forks": 829,
           "lang": "Rust",
           "license": "Apache-2.0",
           "pushed_at": "2026-12-29",
           "desc": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model."
         },
         {
-          "repo": "AienTech/dossier",
-          "url": "https://github.com/AienTech/dossier",
-          "stars": 6406,
-          "forks": 1260,
-          "lang": "TypeScript",
-          "license": "AGPL-3.0",
-          "pushed_at": "2026-12-29",
-          "desc": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile."
+          "repo": "codeWithNitish01/OpenUltron",
+          "url": "https://github.com/codeWithNitish01/OpenUltron",
+          "stars": 6425,
+          "forks": 1077,
+          "lang": "Python",
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-30",
+          "desc": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis."
         }
       ]
     },
@@ -408,8 +408,8 @@
         {
           "repo": "wrong-nebula/sculta",
           "url": "https://github.com/wrong-nebula/sculta",
-          "stars": 42578,
-          "forks": 3271,
+          "stars": 42748,
+          "forks": 3280,
           "lang": "Rust",
           "license": "MIT",
           "pushed_at": "2026-12-29",
@@ -418,8 +418,8 @@
         {
           "repo": "EL4CTEO/blender-skills",
           "url": "https://github.com/EL4CTEO/blender-skills",
-          "stars": 8512,
-          "forks": 723,
+          "stars": 8540,
+          "forks": 726,
           "lang": "Python",
           "license": "MIT",
           "pushed_at": "2026-12-30",
@@ -428,8 +428,8 @@
         {
           "repo": "nexu-io/opengame",
           "url": "https://github.com/nexu-io/opengame",
-          "stars": 8186,
-          "forks": 1207,
+          "stars": 8210,
+          "forks": 1209,
           "lang": "TypeScript",
           "license": "Apache-2.0",
           "pushed_at": "2026-12-31",
@@ -438,18 +438,18 @@
         {
           "repo": "doorlessai/explainer-video",
           "url": "https://github.com/doorlessai/explainer-video",
-          "stars": 8041,
-          "forks": 1291,
+          "stars": 8085,
+          "forks": 1300,
           "lang": "HTML",
           "license": "MIT",
-          "pushed_at": "2026-12-29",
+          "pushed_at": "2026-12-31",
           "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor."
         },
         {
           "repo": "artemnovitckii/claude-animation-skills",
           "url": "https://github.com/artemnovitckii/claude-animation-skills",
-          "stars": 4640,
-          "forks": 726,
+          "stars": 4667,
+          "forks": 728,
           "lang": "HTML",
           "license": "MIT",
           "pushed_at": "2026-12-14",
@@ -458,18 +458,18 @@
         {
           "repo": "Aaryan1524/Visualize",
           "url": "https://github.com/Aaryan1524/Visualize",
-          "stars": 3408,
-          "forks": 372,
+          "stars": 3420,
+          "forks": 373,
           "lang": "HTML",
           "license": "MIT",
-          "pushed_at": "2026-12-28",
+          "pushed_at": "2026-12-31",
           "desc": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises."
         },
         {
           "repo": "Sandflow-ai/sand3d",
           "url": "https://github.com/Sandflow-ai/sand3d",
-          "stars": 3227,
-          "forks": 334,
+          "stars": 3231,
+          "forks": 335,
           "lang": "HTML",
           "license": "Apache-2.0",
           "pushed_at": "2026-12-18",
@@ -478,7 +478,7 @@
         {
           "repo": "voyager-so/vork",
           "url": "https://github.com/voyager-so/vork",
-          "stars": 2935,
+          "stars": 2937,
           "forks": 270,
           "lang": "Rust",
           "license": "NOASSERTION",
@@ -494,8 +494,8 @@
         {
           "repo": "BaaRai/ARTEX",
           "url": "https://github.com/BaaRai/ARTEX",
-          "stars": 59887,
-          "forks": 21545,
+          "stars": 60171,
+          "forks": 21668,
           "lang": "Go",
           "license": "AGPL-3.0",
           "pushed_at": "2026-12-31",
@@ -504,8 +504,8 @@
         {
           "repo": "wrong-nebula/sculta",
           "url": "https://github.com/wrong-nebula/sculta",
-          "stars": 42578,
-          "forks": 3271,
+          "stars": 42748,
+          "forks": 3280,
           "lang": "Rust",
           "license": "MIT",
           "pushed_at": "2026-12-29",
@@ -514,8 +514,8 @@
         {
           "repo": "anomalyco/blood",
           "url": "https://github.com/anomalyco/blood",
-          "stars": 29135,
-          "forks": 1430,
+          "stars": 29834,
+          "forks": 1475,
           "lang": "C",
           "license": "MIT",
           "pushed_at": "2026-12-31",
@@ -524,8 +524,8 @@
         {
           "repo": "ersinkoc/phonebox",
           "url": "https://github.com/ersinkoc/phonebox",
-          "stars": 21277,
-          "forks": 2002,
+          "stars": 21329,
+          "forks": 2004,
           "lang": "JavaScript",
           "license": "MIT",
           "pushed_at": "2026-12-30",
@@ -534,8 +534,8 @@
         {
           "repo": "LewisOrton/tailremote",
           "url": "https://github.com/LewisOrton/tailremote",
-          "stars": 20547,
-          "forks": 1695,
+          "stars": 20645,
+          "forks": 1700,
           "lang": "C",
           "license": "AGPL-3.0",
           "pushed_at": "2026-12-30",
@@ -544,18 +544,18 @@
         {
           "repo": "erkamyaman/rust-anything",
           "url": "https://github.com/erkamyaman/rust-anything",
-          "stars": 18906,
-          "forks": 1596,
+          "stars": 18927,
+          "forks": 1597,
           "lang": "Rust",
           "license": "MIT",
-          "pushed_at": "2026-12-30",
+          "pushed_at": "2026-12-31",
           "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Ko"
         },
         {
           "repo": "l0ng-ai/openidea",
           "url": "https://github.com/l0ng-ai/openidea",
-          "stars": 18158,
-          "forks": 1826,
+          "stars": 18238,
+          "forks": 1837,
           "lang": "TypeScript",
           "license": "Apache-2.0",
           "pushed_at": "2026-12-31",
@@ -564,8 +564,8 @@
         {
           "repo": "microsoft/FreeHand",
           "url": "https://github.com/microsoft/FreeHand",
-          "stars": 15432,
-          "forks": 1330,
+          "stars": 15465,
+          "forks": 1334,
           "lang": "Python",
           "license": "MIT",
           "pushed_at": "2026-12-31",
